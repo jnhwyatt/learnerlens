@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LearnerLens — Find the people who teach English, and the rooms where learners gather</title>
+<meta name="description" content="Audience discovery engine for education-first English-learning outreach. Public professional footprint only — no private personal data.">
+<meta name="theme-color" content="#0B0F17">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="shell">
+
+  <!-- Sidebar navigation (desktop) -->
+  <aside class="side" aria-label="Main navigation">
+    <a class="brand" href="#overview">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="30" height="30" fill="none">
+          <circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="2"/>
+          <circle cx="16" cy="16" r="7" stroke="currentColor" stroke-width="2" opacity=".55"/>
+          <circle cx="16" cy="16" r="1.8" fill="currentColor"/>
+          <line x1="16" y1="16" x2="27.5" y2="8.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="brand-word">Learner<em>Lens</em></span>
+    </a>
+
+    <nav class="side-nav" id="sideNav">
+      <a href="#overview"    data-route="overview"><svg viewBox="0 0 24 24"><path d="M3 11l18-8-8 18-2.5-7.5L3 11z"/></svg><span>The map</span></a>
+      <a href="#creators"    data-route="creators"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span>People who teach</span></a>
+      <a href="#communities" data-route="communities"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4V5z"/></svg><span>Rooms with learners</span></a>
+      <a href="#plan"        data-route="plan"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1"/></svg><span>Plan builder</span></a>
+      <a href="#outreach"    data-route="outreach"><svg viewBox="0 0 24 24"><path d="M3 5h18v13H3z"/><path d="M3 6l9 7 9-7"/></svg><span>Outreach kit</span></a>
+      <a href="#method"      data-route="method"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/></svg><span>Method &amp; sources</span></a>
+    </nav>
+
+    <div class="side-foot">
+      <p>Education-first audience discovery.<br>Public footprint only. No private data.</p>
+      <p class="side-updated" id="updatedTag"></p>
+    </div>
+  </aside>
+
+  <!-- Main column -->
+  <div class="main">
+    <header class="topbar">
+      <a class="brand brand-top" href="#overview">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="26" height="26" fill="none">
+            <circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="2"/>
+            <circle cx="16" cy="16" r="7" stroke="currentColor" stroke-width="2" opacity=".55"/>
+            <circle cx="16" cy="16" r="1.8" fill="currentColor"/>
+            <line x1="16" y1="16" x2="27.5" y2="8.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-word">Learner<em>Lens</em></span>
+      </a>
+      <span class="topbar-tag">English-learning audience intelligence · updated <span id="updatedTagTop"></span></span>
+    </header>
+
+    <main id="view" class="view" tabindex="-1"></main>
+
+    <footer class="foot">
+      <p>Built to reach learners ethically: index the public faces of the learning world and the rooms where learners gather — never private individuals' personal data. See <a href="#method">Method &amp; sources</a>.</p>
+    </footer>
+  </div>
+
+  <!-- Bottom tab bar (mobile) -->
+  <nav class="tabbar" id="tabbar" aria-label="Main navigation">
+    <a href="#overview"    data-route="overview"><svg viewBox="0 0 24 24"><path d="M3 11l18-8-8 18-2.5-7.5L3 11z"/></svg><span>Map</span></a>
+    <a href="#creators"    data-route="creators"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span>People</span></a>
+    <a href="#communities" data-route="communities"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4V5z"/></svg><span>Rooms</span></a>
+    <a href="#plan"        data-route="plan"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1"/></svg><span>Plan</span></a>
+    <a href="#outreach"    data-route="outreach"><svg viewBox="0 0 24 24"><path d="M3 5h18v13H3z"/><path d="M3 6l9 7 9-7"/></svg><span>Messages</span></a>
+    <a href="#method"      data-route="method"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/></svg><span>Method</span></a>
+  </nav>
+
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
